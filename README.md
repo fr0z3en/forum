@@ -20,6 +20,9 @@
 
 <p align="center"><img src="docs/screens/home.png" width="860" alt="Главная"></p>
 <p align="center"><img src="docs/screens/thread.png" width="860" alt="Тема"></p>
+<p align="center"><img src="docs/screens/compose.png" width="860" alt="Создание темы"></p>
+<p align="center"><img src="docs/screens/profile.png" width="860" alt="Профиль"></p>
+<p align="center"><img src="docs/screens/settings.png" width="860" alt="Настройки"></p>
 
 (ник, аватарки и содержимое на скринах — для примера, никакой реальной переписки тут нет)
 
