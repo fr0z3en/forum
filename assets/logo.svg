@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 553 128" width="553" height="128" role="img" aria-label="FORUM"><defs>
+<linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#f6efff"/><stop offset="1" stop-color="#cdb2ee"/></linearGradient>
+<linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f08bff"/><stop offset=".5" stop-color="#b45cf5"/><stop offset="1" stop-color="#6d28c9"/></linearGradient>
+<linearGradient id="q" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3b8ff"/><stop offset="1" stop-color="#8a3fe0"/></linearGradient>
+</defs><g transform="translate(0 4)"><g>
+<path fill="#d9a8ff" d="M60 0L112 30L88 44L60 28Z"/>
+<path fill="#a855f0" d="M112 30V90L88 76V44Z"/>
+<path fill="#6b24bd" d="M112 90L60 120V92L88 76Z"/>
+<path fill="#4a168a" d="M60 120L8 90L32 76L60 92Z"/>
+<path fill="#7a2fd0" d="M8 90V30L32 44V76Z"/>
+<path fill="#f3dcff" d="M8 30L60 0V28L32 44Z"/>
+<path fill="#170b26" d="M60 28L88 44V76L60 92L32 76V44Z"/>
+<path fill="url(#p)" d="M60 36Q64 56 82 60Q64 64 60 84Q56 64 38 60Q56 56 60 36Z"/>
+</g></g><text x="144" y="104" font-family="OnyxCond,'Arial Narrow',sans-serif" font-weight="800" font-size="84" letter-spacing="1" fill="url(#w)">FORUM</text></svg>

@@ -1,0 +1,17 @@
+# ONYX RP forum
+Options -Indexes
+DirectoryIndex index.php
+
+<Files ".user.ini">
+Require all denied
+</Files>
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# code and settings are never served
+RewriteRule ^(app|inc|cache)(/|$) - [F,L]
+RewriteRule ^config(\.example)?\.php$ - [F,L]
+# the previous forum is switched off: its pages lead to the new one
+RewriteRule ^(admin|install|archive)(/.*)?$ / [R=302,L]
+RewriteRule ^(announcements|attachment|calendar|captcha|contact|css|editpost|forumdisplay|global|managegroup|member|memberlist|misc|modcp|moderation|newreply|newthread|online|polls|portal|printthread|private|ratethread|report|reputation|rss|search|sendthread|showteam|showthread|stats|syndication|task|usercp|usercp2|warnings|xmlhttp)\.php$ /? [R=302,L]
+</IfModule>
